@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
 $username = "root";
-$password = "8223cc68";
-$dbname = "phpproject";
+$password = "password";
+$dbname = "testdb";
 $conn = new mysqli($host,$username, $password, $dbname);
 
 require_once 'queries.php';
